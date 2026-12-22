@@ -1,0 +1,23 @@
+// Table name: Process_Data. Carefully set timestamp columns to Date/Time, Cost and SLA_Minutes to numeric types.
+Duration_Minutes =
+IF(Process_Data[Status] = "Completed" && NOT ISBLANK(Process_Data[Start_Time]) && NOT ISBLANK(Process_Data[End_Time]) && Process_Data[End_Time] >= Process_Data[Start_Time], DATEDIFF(Process_Data[Start_Time], Process_Data[End_Time], MINUTE), BLANK())
+
+Total Tasks = DISTINCTCOUNT(Process_Data[Task_ID])
+
+Completed Tasks = CALCULATE([Total Tasks], KEEPFILTERS(Process_Data[Status] = "Completed"))
+
+Open Tasks = [Total Tasks] - [Completed Tasks]
+
+Total Cost = SUM(Process_Data[Cost])
+
+Average Lead Time (min) = AVERAGE(Process_Data[Duration_Minutes])
+
+Process Instances = DISTINCTCOUNT(Process_Data[Process_ID])
+
+Cost per Process = DIVIDE([Total Cost], [Process Instances])
+
+Cost per Task = DIVIDE([Total Cost], [Total Tasks])
+
+Completion Rate = DIVIDE([Completed Tasks], [Total Tasks])
+
+SLA Compliance = DIVIDE(CALCULATE(COUNTROWS(Process_Data), KEEPFILTERS(FILTER(Process_Data, NOT ISBLANK(Process_Data[Duration_Minutes]) && Process_Data[Duration_Minutes] <= Process_Data[SLA_Minutes]))), COUNT(Process_Data[Duration_Minutes]))

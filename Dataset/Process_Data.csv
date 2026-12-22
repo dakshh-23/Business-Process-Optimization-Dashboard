@@ -1,0 +1,51 @@
+Task_ID,Process_ID,Date,Process,Department,Step,Start_Time,End_Time,Cost,Status,Owner,SLA_Minutes
+T001,P001,2026-11-02,Order Fulfillment,Operations,Intake,2026-11-02 09:00:00,2026-11-02 09:07:00,12,Completed,Aarav,20
+T002,P001,2026-11-02,Order Fulfillment,Operations,Verification,2026-11-02 09:12:00,2026-11-02 09:35:00,29,Completed,Meera,25
+T003,P001,2026-11-02,Order Fulfillment,Finance,Approval,2026-11-02 09:40:00,2026-11-02 10:34:00,50,Completed,Rohan,35
+T004,P001,2026-11-02,Order Fulfillment,Operations,Execution,2026-11-02 10:39:00,2026-11-02 11:21:00,90,Completed,Sara,45
+T005,P001,2026-11-02,Order Fulfillment,Operations,Closure,2026-11-02 11:26:00,2026-11-02 11:44:00,18,Completed,Vikram,15
+T006,P002,2026-11-03,Inventory Check,Operations,Intake,2026-11-03 09:10:00,2026-11-03 09:27:00,28,Completed,Meera,20
+T007,P002,2026-11-03,Inventory Check,Operations,Verification,2026-11-03 09:32:00,2026-11-03 10:05:00,45,Completed,Rohan,25
+T008,P002,2026-11-03,Inventory Check,Finance,Approval,2026-11-03 10:10:00,2026-11-03 11:14:00,49,Completed,Sara,35
+T009,P002,2026-11-03,Inventory Check,Supply Chain,Execution,2026-11-03 11:19:00,2026-11-03 11:56:00,89,Completed,Vikram,45
+T010,P002,2026-11-03,Inventory Check,Operations,Closure,2026-11-03 12:01:00,2026-11-03 12:14:00,34,Completed,Aarav,15
+T011,P003,2026-11-09,Order Fulfillment,Operations,Intake,2026-11-09 09:00:00,2026-11-09 09:21:00,17,Completed,Meera,20
+T012,P003,2026-11-09,Order Fulfillment,Operations,Verification,2026-11-09 09:26:00,2026-11-09 09:48:00,34,Completed,Rohan,25
+T013,P003,2026-11-09,Order Fulfillment,Finance,Approval,2026-11-09 09:53:00,2026-11-09 10:46:00,55,Completed,Sara,35
+T014,P003,2026-11-09,Order Fulfillment,Operations,Execution,2026-11-09 10:51:00,2026-11-09 11:32:00,78,Completed,Vikram,45
+T015,P003,2026-11-09,Order Fulfillment,Operations,Closure,2026-11-09 11:37:00,2026-11-09 11:54:00,23,Completed,Aarav,15
+T016,P004,2026-11-10,Inventory Check,Operations,Intake,2026-11-10 09:10:00,2026-11-10 09:26:00,33,Completed,Rohan,20
+T017,P004,2026-11-10,Inventory Check,Operations,Verification,2026-11-10 09:31:00,2026-11-10 10:03:00,33,Completed,Sara,25
+T018,P004,2026-11-10,Inventory Check,Finance,Approval,2026-11-10 10:08:00,2026-11-10 11:11:00,54,Completed,Vikram,35
+T019,P004,2026-11-10,Inventory Check,Supply Chain,Execution,2026-11-10 11:16:00,2026-11-10 11:52:00,94,Completed,Aarav,45
+T020,P004,2026-11-10,Inventory Check,Operations,Closure,,,0,Pending,Meera,15
+T021,P005,2026-11-16,Order Fulfillment,Operations,Intake,2026-11-16 09:00:00,2026-11-16 09:20:00,22,Completed,Aarav,20
+T022,P005,2026-11-16,Order Fulfillment,Operations,Verification,2026-11-16 09:25:00,2026-11-16 09:46:00,39,Completed,Meera,25
+T023,P005,2026-11-16,Order Fulfillment,Finance,Approval,2026-11-16 09:51:00,2026-11-16 10:43:00,43,Completed,Rohan,35
+T024,P005,2026-11-16,Order Fulfillment,Operations,Execution,2026-11-16 10:48:00,2026-11-16 11:28:00,83,Completed,Sara,45
+T025,P005,2026-11-16,Order Fulfillment,Operations,Closure,2026-11-16 11:33:00,2026-11-16 11:49:00,28,Completed,Vikram,15
+T026,P006,2026-11-17,Inventory Check,Operations,Intake,2026-11-17 09:10:00,2026-11-17 09:25:00,21,Completed,Meera,20
+T027,P006,2026-11-17,Inventory Check,Operations,Verification,2026-11-17 09:30:00,2026-11-17 10:01:00,38,Completed,Rohan,25
+T028,P006,2026-11-17,Inventory Check,Finance,Approval,2026-11-17 10:06:00,2026-11-17 11:08:00,59,Completed,Sara,35
+T029,P006,2026-11-17,Inventory Check,Supply Chain,Execution,2026-11-17 11:13:00,2026-11-17 12:03:00,82,Completed,Vikram,45
+T030,P006,2026-11-17,Inventory Check,Operations,Closure,2026-11-17 12:08:00,2026-11-17 12:19:00,27,Completed,Aarav,15
+T031,P007,2026-11-23,Order Fulfillment,Operations,Intake,2026-11-23 09:00:00,2026-11-23 09:19:00,27,Completed,Meera,20
+T032,P007,2026-11-23,Order Fulfillment,Operations,Verification,2026-11-23 09:24:00,2026-11-23 09:44:00,27,Completed,Rohan,25
+T033,P007,2026-11-23,Order Fulfillment,Finance,Approval,2026-11-23 09:49:00,2026-11-23 10:40:00,48,Completed,Sara,35
+T034,P007,2026-11-23,Order Fulfillment,Operations,Execution,2026-11-23 10:45:00,2026-11-23 11:24:00,88,Completed,Vikram,45
+T035,P007,2026-11-23,Order Fulfillment,Operations,Closure,2026-11-23 11:29:00,,8,In Progress,Aarav,15
+T036,P008,2026-11-24,Inventory Check,Operations,Intake,2026-11-24 09:10:00,2026-11-24 09:24:00,26,Completed,Rohan,20
+T037,P008,2026-11-24,Inventory Check,Operations,Verification,2026-11-24 09:29:00,2026-11-24 09:59:00,43,Completed,Sara,25
+T038,P008,2026-11-24,Inventory Check,Finance,Approval,2026-11-24 10:04:00,2026-11-24 11:05:00,47,Completed,Vikram,35
+T039,P008,2026-11-24,Inventory Check,Supply Chain,Execution,2026-11-24 11:10:00,2026-11-24 11:59:00,87,Completed,Aarav,45
+T040,P008,2026-11-24,Inventory Check,Operations,Closure,2026-11-24 12:04:00,2026-11-24 12:14:00,32,Completed,Meera,15
+T041,P009,2026-11-30,Order Fulfillment,Operations,Intake,2026-11-30 09:00:00,2026-11-30 09:18:00,15,Completed,Aarav,20
+T042,P009,2026-11-30,Order Fulfillment,Operations,Verification,2026-11-30 09:23:00,2026-11-30 09:57:00,32,Completed,Meera,25
+T043,P009,2026-11-30,Order Fulfillment,Finance,Approval,2026-11-30 10:02:00,2026-11-30 10:42:00,53,Completed,Rohan,35
+T044,P009,2026-11-30,Order Fulfillment,Operations,Execution,2026-11-30 10:47:00,2026-11-30 11:25:00,76,Completed,Sara,45
+T045,P009,2026-11-30,Order Fulfillment,Operations,Closure,2026-11-30 11:30:00,2026-11-30 11:44:00,21,Completed,Vikram,15
+T046,P010,2026-12-01,Inventory Check,Operations,Intake,2026-12-01 09:10:00,2026-12-01 09:23:00,31,Completed,Meera,20
+T047,P010,2026-12-01,Inventory Check,Operations,Verification,2026-12-01 09:28:00,2026-12-01 09:57:00,31,Completed,Rohan,25
+T048,P010,2026-12-01,Inventory Check,Finance,Approval,2026-12-01 10:02:00,2026-12-01 10:52:00,52,Completed,Sara,35
+T049,P010,2026-12-01,Inventory Check,Supply Chain,Execution,2026-12-01 10:57:00,2026-12-01 11:45:00,92,Completed,Vikram,45
+T050,P010,2026-12-01,Inventory Check,Operations,Closure,2026-12-01 11:50:00,,10,In Progress,Aarav,15
